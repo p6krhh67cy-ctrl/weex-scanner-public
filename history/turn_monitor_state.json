@@ -1,19 +1,19 @@
 {
-  "updated_at_ms": 1796380800979,
+  "updated_at_ms": 1796381400489,
   "symbols": {
     "SHAZUSDT": {
       "cycle_state": "WATCH_PUMP",
       "lane": "PUMP",
       "ready": false,
       "timing": 20.0,
-      "confidence": 47.0,
-      "dump_score": 65,
+      "confidence": 35.0,
+      "dump_score": 35,
       "price": 25.0,
       "first_watch_ms": 1796377200552,
       "watch_reset_ms": 1796380800979,
       "watch_high_price": 25.0,
       "multi_day_hold": true,
-      "last_seen_ms": 1796380800979,
+      "last_seen_ms": 1796381400489,
       "last_ready_alert_ms": 0
     },
     "MUUUSDT": {
@@ -28,14 +28,14 @@
       "watch_reset_ms": 1796380800979,
       "watch_high_price": 13.69,
       "multi_day_hold": false,
-      "last_seen_ms": 1796380800979,
+      "last_seen_ms": 1796381400489,
       "last_ready_alert_ms": 0
     },
     "BEUSDT": {
       "cycle_state": "WATCH_PUMP",
       "lane": "PUMP",
       "ready": false,
-      "timing": 50.0,
+      "timing": 42.0,
       "confidence": 66.0,
       "dump_score": 65,
       "price": 213.9,
@@ -43,7 +43,7 @@
       "watch_reset_ms": 1796332200886,
       "watch_high_price": 227.71,
       "multi_day_hold": true,
-      "last_seen_ms": 1796380800979,
+      "last_seen_ms": 1796381400489,
       "last_ready_alert_ms": 0
     },
     "PANWUSDT": {
@@ -58,7 +58,7 @@
       "watch_reset_ms": 1796380800979,
       "watch_high_price": 457.5,
       "multi_day_hold": true,
-      "last_seen_ms": 1796380800979,
+      "last_seen_ms": 1796381400489,
       "last_ready_alert_ms": 0
     },
     "ZECUSDT": {
@@ -66,14 +66,14 @@
       "lane": "PUMP",
       "ready": false,
       "timing": 20.0,
-      "confidence": 25.0,
+      "confidence": 31.0,
       "dump_score": 30,
       "price": 939.04,
       "first_watch_ms": 1796370000446,
       "watch_reset_ms": 1796380800979,
       "watch_high_price": 939.04,
       "multi_day_hold": true,
-      "last_seen_ms": 1796380800979,
+      "last_seen_ms": 1796381400489,
       "last_ready_alert_ms": 0
     },
     "RAMUSDT": {
@@ -88,7 +88,7 @@
       "watch_reset_ms": 1796380800979,
       "watch_high_price": 5.24,
       "multi_day_hold": false,
-      "last_seen_ms": 1796380800979,
+      "last_seen_ms": 1796381400489,
       "last_ready_alert_ms": 0
     },
     "COHRUSDT": {
@@ -103,7 +103,7 @@
       "watch_reset_ms": 1796380800979,
       "watch_high_price": 254.24,
       "multi_day_hold": true,
-      "last_seen_ms": 1796380800979,
+      "last_seen_ms": 1796381400489,
       "last_ready_alert_ms": 0
     },
     "CBRSUSDT": {
@@ -118,14 +118,14 @@
       "watch_reset_ms": 1796321401049,
       "watch_high_price": 130.95,
       "multi_day_hold": true,
-      "last_seen_ms": 1796380800979,
+      "last_seen_ms": 1796381400489,
       "last_ready_alert_ms": 0
     },
     "MVLLUSDT": {
       "cycle_state": "WATCH_PUMP",
       "lane": "PUMP",
       "ready": false,
-      "timing": 28.0,
+      "timing": 20.0,
       "confidence": 34.0,
       "dump_score": 65,
       "price": 9.082,
@@ -133,7 +133,7 @@
       "watch_reset_ms": 1796380800979,
       "watch_high_price": 9.082,
       "multi_day_hold": false,
-      "last_seen_ms": 1796380800979,
+      "last_seen_ms": 1796381400489,
       "last_ready_alert_ms": 0
     },
     "ALGOUSDT": {
@@ -141,14 +141,14 @@
       "lane": "PUMP",
       "ready": false,
       "timing": 42.0,
-      "confidence": 45.0,
+      "confidence": 51.0,
       "dump_score": 65,
       "price": 0.10318,
       "first_watch_ms": 1796379000985,
       "watch_reset_ms": 1796380800979,
       "watch_high_price": 0.10318,
       "multi_day_hold": true,
-      "last_seen_ms": 1796380800979,
+      "last_seen_ms": 1796381400489,
       "last_ready_alert_ms": 0
     },
     "TSLLUSDT": {
@@ -163,7 +163,7 @@
       "watch_reset_ms": 1796380800979,
       "watch_high_price": 11.498,
       "multi_day_hold": true,
-      "last_seen_ms": 1796380800979,
+      "last_seen_ms": 1796381400489,
       "last_ready_alert_ms": 0
     },
     "RDWUSDT": {
@@ -178,7 +178,7 @@
       "watch_reset_ms": 1796368200862,
       "watch_high_price": 7.53,
       "multi_day_hold": true,
-      "last_seen_ms": 1796380800979,
+      "last_seen_ms": 1796381400489,
       "last_ready_alert_ms": 0
     },
     "DELLUSDT": {
@@ -186,14 +186,14 @@
       "lane": "PUMP",
       "ready": false,
       "timing": 28.0,
-      "confidence": 42.0,
+      "confidence": 46.0,
       "dump_score": 65,
       "price": 359.99,
       "first_watch_ms": 1796323200343,
       "watch_reset_ms": 1796368200862,
       "watch_high_price": 380.68,
       "multi_day_hold": true,
-      "last_seen_ms": 1796380800979,
+      "last_seen_ms": 1796381400489,
       "last_ready_alert_ms": 0
     },
     "TQQQUSDT": {
@@ -208,7 +208,7 @@
       "watch_reset_ms": 1796380800979,
       "watch_high_price": 50.82,
       "multi_day_hold": true,
-      "last_seen_ms": 1796380800979,
+      "last_seen_ms": 1796381400489,
       "last_ready_alert_ms": 0
     },
     "NBISUSDT": {
@@ -223,7 +223,7 @@
       "watch_reset_ms": 1796380800979,
       "watch_high_price": 108.57,
       "multi_day_hold": false,
-      "last_seen_ms": 1796380800979,
+      "last_seen_ms": 1796381400489,
       "last_ready_alert_ms": 0
     },
     "MINIMAXUSDT": {
@@ -238,37 +238,22 @@
       "watch_reset_ms": 1796380800979,
       "watch_high_price": 20.72,
       "multi_day_hold": false,
-      "last_seen_ms": 1796380800979,
+      "last_seen_ms": 1796381400489,
       "last_ready_alert_ms": 0
     },
     "INTWUSDT": {
       "cycle_state": "WATCH_RETEST",
       "lane": "RETEST",
       "ready": false,
-      "timing": 62.0,
-      "confidence": 62.0,
+      "timing": 20.0,
+      "confidence": 36.0,
       "dump_score": 35,
       "price": 5.708,
       "first_watch_ms": 1796380800979,
       "watch_reset_ms": 1796380800979,
       "watch_high_price": 5.708,
       "multi_day_hold": false,
-      "last_seen_ms": 1796380800979,
-      "last_ready_alert_ms": 0
-    },
-    "HPEUSDT": {
-      "cycle_state": "WATCH_RETEST",
-      "lane": "RETEST",
-      "ready": false,
-      "timing": 50.0,
-      "confidence": 68.0,
-      "dump_score": 65,
-      "price": 46.41,
-      "first_watch_ms": 1796380800979,
-      "watch_reset_ms": 1796380800979,
-      "watch_high_price": 46.41,
-      "multi_day_hold": false,
-      "last_seen_ms": 1796380800979,
+      "last_seen_ms": 1796381400489,
       "last_ready_alert_ms": 0
     },
     "SKHYUSDT": {
@@ -283,14 +268,14 @@
       "watch_reset_ms": 1796380800979,
       "watch_high_price": 133.04,
       "multi_day_hold": false,
-      "last_seen_ms": 1796380800979,
+      "last_seen_ms": 1796381400489,
       "last_ready_alert_ms": 0
     },
     "BTWUSDT": {
       "cycle_state": "READY_FOR_CHAT",
       "lane": "PUMP",
       "ready": true,
-      "timing": 70.0,
+      "timing": 52.0,
       "confidence": 52.0,
       "dump_score": 65,
       "price": 2.4383,
@@ -298,22 +283,22 @@
       "watch_reset_ms": 1796377200552,
       "watch_high_price": 2.4622,
       "multi_day_hold": true,
-      "last_seen_ms": 1796380800979,
+      "last_seen_ms": 1796381400489,
       "last_ready_alert_ms": 1796379000985
     },
     "IONQUSDT": {
       "cycle_state": "READY_FOR_CHAT",
       "lane": "PUMP",
       "ready": true,
-      "timing": 42.0,
-      "confidence": 49.0,
+      "timing": 60.0,
+      "confidence": 55.0,
       "dump_score": 65,
       "price": 33.35,
       "first_watch_ms": 1796368200862,
       "watch_reset_ms": 1796380800979,
       "watch_high_price": 33.35,
       "multi_day_hold": true,
-      "last_seen_ms": 1796380800979,
+      "last_seen_ms": 1796381400489,
       "last_ready_alert_ms": 1796379000985
     },
     "IDOLUSDT": {
@@ -321,14 +306,14 @@
       "lane": "PUMP",
       "ready": false,
       "timing": 42.0,
-      "confidence": 24.0,
+      "confidence": 32.0,
       "dump_score": 30,
       "price": 0.024856,
       "first_watch_ms": 1796368200862,
       "watch_reset_ms": 1796379000985,
       "watch_high_price": 0.02513,
       "multi_day_hold": true,
-      "last_seen_ms": 1796380800979,
+      "last_seen_ms": 1796381400489,
       "last_ready_alert_ms": 0
     },
     "QNTXUSDT": {
@@ -336,14 +321,14 @@
       "lane": "RETEST",
       "ready": false,
       "timing": 50.0,
-      "confidence": 48.0,
+      "confidence": 42.0,
       "dump_score": 65,
       "price": 53.36,
       "first_watch_ms": 1796368200862,
       "watch_reset_ms": 1796380800979,
       "watch_high_price": 53.36,
       "multi_day_hold": false,
-      "last_seen_ms": 1796380800979,
+      "last_seen_ms": 1796381400489,
       "last_ready_alert_ms": 0
     },
     "LITEUSDT": {
@@ -358,7 +343,7 @@
       "watch_reset_ms": 1796368200862,
       "watch_high_price": 626.23,
       "multi_day_hold": false,
-      "last_seen_ms": 1796380800979,
+      "last_seen_ms": 1796381400489,
       "last_ready_alert_ms": 0
     },
     "IRENUSDT": {
@@ -373,22 +358,22 @@
       "watch_reset_ms": 1796368200862,
       "watch_high_price": 16.923,
       "multi_day_hold": false,
-      "last_seen_ms": 1796380800979,
+      "last_seen_ms": 1796381400489,
       "last_ready_alert_ms": 0
     },
     "AAOIUSDT": {
       "cycle_state": "WATCH_RETEST",
       "lane": "RETEST",
       "ready": false,
-      "timing": 42.0,
-      "confidence": 52.0,
-      "dump_score": 65,
+      "timing": 20.0,
+      "confidence": 36.0,
+      "dump_score": 35,
       "price": 41.49,
       "first_watch_ms": 1796319600902,
       "watch_reset_ms": 1796368200862,
       "watch_high_price": 45.24,
       "multi_day_hold": false,
-      "last_seen_ms": 1796380800979,
+      "last_seen_ms": 1796381400489,
       "last_ready_alert_ms": 0
     }
   }
