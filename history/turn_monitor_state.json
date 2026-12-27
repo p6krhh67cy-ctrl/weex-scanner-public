@@ -1,11 +1,11 @@
 {
-  "updated_at_ms": 1798402200941,
+  "updated_at_ms": 1798402800645,
   "symbols": {
     "MAGMAUSDT": {
       "cycle_state": "WATCH_PUMP",
       "lane": "PUMP",
       "ready": false,
-      "timing": 70.0,
+      "timing": 86.0,
       "confidence": 50.0,
       "dump_score": 30,
       "price": 0.47277,
@@ -13,7 +13,7 @@
       "watch_reset_ms": 1798402200941,
       "watch_high_price": 0.47277,
       "multi_day_hold": true,
-      "last_seen_ms": 1798402200941,
+      "last_seen_ms": 1798402800645,
       "last_ready_alert_ms": 0
     },
     "GWEIUSDT": {
@@ -28,7 +28,7 @@
       "watch_reset_ms": 1798382400829,
       "watch_high_price": 0.01778,
       "multi_day_hold": false,
-      "last_seen_ms": 1798402200941,
+      "last_seen_ms": 1798402800645,
       "last_ready_alert_ms": 1798384200759
     },
     "PROMUSDT": {
@@ -43,7 +43,7 @@
       "watch_reset_ms": 1798402200941,
       "watch_high_price": 4.415,
       "multi_day_hold": false,
-      "last_seen_ms": 1798402200941,
+      "last_seen_ms": 1798402800645,
       "last_ready_alert_ms": 0
     },
     "STRKUSDT": {
@@ -51,14 +51,14 @@
       "lane": "PUMP",
       "ready": false,
       "timing": 38.0,
-      "confidence": 41.0,
+      "confidence": 57.0,
       "dump_score": 65,
       "price": 0.06125,
       "first_watch_ms": 1798364401304,
       "watch_reset_ms": 1798371600776,
       "watch_high_price": 0.06407,
       "multi_day_hold": true,
-      "last_seen_ms": 1798402200941,
+      "last_seen_ms": 1798402800645,
       "last_ready_alert_ms": 1798371600776
     },
     "PUMPUSDT": {
@@ -73,7 +73,7 @@
       "watch_reset_ms": 1798395000519,
       "watch_high_price": 0.003473,
       "multi_day_hold": true,
-      "last_seen_ms": 1798402200941,
+      "last_seen_ms": 1798402800645,
       "last_ready_alert_ms": 0
     },
     "IDOLUSDT": {
@@ -88,29 +88,29 @@
       "watch_reset_ms": 1798369800717,
       "watch_high_price": 0.030841,
       "multi_day_hold": true,
-      "last_seen_ms": 1798402200941,
+      "last_seen_ms": 1798402800645,
       "last_ready_alert_ms": 0
     },
     "MONUSDT": {
       "cycle_state": "WATCH_PUMP",
       "lane": "PUMP",
       "ready": false,
-      "timing": 52.0,
-      "confidence": 41.0,
+      "timing": 42.0,
+      "confidence": 35.0,
       "dump_score": 30,
       "price": 0.009262,
       "first_watch_ms": 1798398600923,
       "watch_reset_ms": 1798398600923,
       "watch_high_price": 0.009344,
       "multi_day_hold": true,
-      "last_seen_ms": 1798402200941,
+      "last_seen_ms": 1798402800645,
       "last_ready_alert_ms": 0
     },
     "BLESSUSDT": {
       "cycle_state": "WATCH_RETEST",
       "lane": "RETEST",
       "ready": false,
-      "timing": 66.0,
+      "timing": 58.0,
       "confidence": 52.0,
       "dump_score": 65,
       "price": 0.011236,
@@ -118,22 +118,22 @@
       "watch_reset_ms": 1798389601543,
       "watch_high_price": 0.011574,
       "multi_day_hold": false,
-      "last_seen_ms": 1798402200941,
+      "last_seen_ms": 1798402800645,
       "last_ready_alert_ms": 0
     },
     "RIVERUSDT": {
       "cycle_state": "WATCH_PUMP",
       "lane": "PUMP",
       "ready": false,
-      "timing": 70.0,
-      "confidence": 44.0,
+      "timing": 52.0,
+      "confidence": 36.0,
       "dump_score": 30,
       "price": 1.3831,
       "first_watch_ms": 1798366201292,
       "watch_reset_ms": 1798400400436,
       "watch_high_price": 1.4173,
       "multi_day_hold": true,
-      "last_seen_ms": 1798402200941,
+      "last_seen_ms": 1798402800645,
       "last_ready_alert_ms": 0
     },
     "BLUAIUSDT": {
@@ -148,7 +148,7 @@
       "watch_reset_ms": 1798387800404,
       "watch_high_price": 0.007287,
       "multi_day_hold": true,
-      "last_seen_ms": 1798402200941,
+      "last_seen_ms": 1798402800645,
       "last_ready_alert_ms": 0
     },
     "COWUSDT": {
@@ -163,7 +163,7 @@
       "watch_reset_ms": 1798384200759,
       "watch_high_price": 0.1163,
       "multi_day_hold": false,
-      "last_seen_ms": 1798402200941,
+      "last_seen_ms": 1798402800645,
       "last_ready_alert_ms": 0
     }
   }
