@@ -1,5 +1,5 @@
 {
-  "updated_at_ms": 1798476000687,
+  "updated_at_ms": 1798476601060,
   "symbols": {
     "GWEIUSDT": {
       "cycle_state": "WATCH_RETEST",
@@ -13,7 +13,7 @@
       "watch_reset_ms": 1798468800526,
       "watch_high_price": 0.017,
       "multi_day_hold": false,
-      "last_seen_ms": 1798476000687,
+      "last_seen_ms": 1798476601060,
       "last_ready_alert_ms": 0
     },
     "TRUSTUSDT": {
@@ -28,29 +28,29 @@
       "watch_reset_ms": 1798474201108,
       "watch_high_price": 0.10562,
       "multi_day_hold": true,
-      "last_seen_ms": 1798476000687,
+      "last_seen_ms": 1798476601060,
       "last_ready_alert_ms": 0
     },
     "PIEVERSEUSDT": {
       "cycle_state": "WATCH_PUMP",
       "lane": "PUMP",
       "ready": false,
-      "timing": 70.0,
-      "confidence": 78.0,
+      "timing": 78.0,
+      "confidence": 80.0,
       "dump_score": 65,
       "price": 4.551,
       "first_watch_ms": 1798468800526,
       "watch_reset_ms": 1798472401194,
       "watch_high_price": 4.571,
       "multi_day_hold": true,
-      "last_seen_ms": 1798476000687,
+      "last_seen_ms": 1798476601060,
       "last_ready_alert_ms": 0
     },
     "BLESSUSDT": {
       "cycle_state": "WATCH_PUMP",
       "lane": "PUMP",
       "ready": false,
-      "timing": 52.0,
+      "timing": 42.0,
       "confidence": 46.0,
       "dump_score": 65,
       "price": 0.011696,
@@ -58,22 +58,22 @@
       "watch_reset_ms": 1798472401194,
       "watch_high_price": 0.011893,
       "multi_day_hold": true,
-      "last_seen_ms": 1798476000687,
+      "last_seen_ms": 1798476601060,
       "last_ready_alert_ms": 0
     },
     "ZCSHUSDT": {
       "cycle_state": "WATCH_PUMP",
       "lane": "PUMP",
       "ready": false,
-      "timing": 70.0,
-      "confidence": 64.0,
+      "timing": 50.0,
+      "confidence": 56.0,
       "dump_score": 65,
       "price": 20.87,
       "first_watch_ms": 1798474201108,
       "watch_reset_ms": 1798474201108,
       "watch_high_price": 20.9,
       "multi_day_hold": true,
-      "last_seen_ms": 1798476000687,
+      "last_seen_ms": 1798476601060,
       "last_ready_alert_ms": 0
     },
     "FRAXUSDT": {
@@ -88,7 +88,7 @@
       "watch_reset_ms": 1798476000687,
       "watch_high_price": 0.48546,
       "multi_day_hold": true,
-      "last_seen_ms": 1798476000687,
+      "last_seen_ms": 1798476601060,
       "last_ready_alert_ms": 0
     }
   }
