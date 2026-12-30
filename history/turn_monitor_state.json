@@ -1,5 +1,5 @@
 {
-  "updated_at_ms": 1798618200610,
+  "updated_at_ms": 1798618800677,
   "symbols": {
     "MAGMAUSDT": {
       "cycle_state": "WATCH_PUMP",
@@ -13,7 +13,7 @@
       "watch_reset_ms": 1798618200610,
       "watch_high_price": 4.61503,
       "multi_day_hold": true,
-      "last_seen_ms": 1798618200610,
+      "last_seen_ms": 1798618800677,
       "last_ready_alert_ms": 0
     },
     "RIVERUSDT": {
@@ -28,14 +28,14 @@
       "watch_reset_ms": 1798618200610,
       "watch_high_price": 1.6628,
       "multi_day_hold": true,
-      "last_seen_ms": 1798618200610,
+      "last_seen_ms": 1798618800677,
       "last_ready_alert_ms": 0
     },
     "PUMPUSDT": {
       "cycle_state": "WATCH_PUMP",
       "lane": "PUMP",
       "ready": false,
-      "timing": 68.0,
+      "timing": 78.0,
       "confidence": 79.0,
       "dump_score": 65,
       "price": 0.003418,
@@ -43,14 +43,14 @@
       "watch_reset_ms": 1798616401392,
       "watch_high_price": 0.003453,
       "multi_day_hold": true,
-      "last_seen_ms": 1798618200610,
+      "last_seen_ms": 1798618800677,
       "last_ready_alert_ms": 0
     },
     "FHEUSDT": {
       "cycle_state": "WATCH_PUMP",
       "lane": "PUMP",
       "ready": false,
-      "timing": 52.0,
+      "timing": 60.0,
       "confidence": 51.0,
       "dump_score": 65,
       "price": 0.02272,
@@ -58,14 +58,14 @@
       "watch_reset_ms": 1798614600913,
       "watch_high_price": 0.02415,
       "multi_day_hold": true,
-      "last_seen_ms": 1798618200610,
+      "last_seen_ms": 1798618800677,
       "last_ready_alert_ms": 0
     },
     "IDOLUSDT": {
       "cycle_state": "WATCH_PUMP",
       "lane": "PUMP",
       "ready": false,
-      "timing": 78.0,
+      "timing": 62.0,
       "confidence": 69.0,
       "dump_score": 65,
       "price": 0.028193,
@@ -73,7 +73,7 @@
       "watch_reset_ms": 1798614600913,
       "watch_high_price": 0.030601,
       "multi_day_hold": true,
-      "last_seen_ms": 1798618200610,
+      "last_seen_ms": 1798618800677,
       "last_ready_alert_ms": 0
     }
   }
