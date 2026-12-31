@@ -1,4 +1,95 @@
 {
-  "updated_at_ms": 1798739401173,
-  "symbols": {}
+  "updated_at_ms": 1798740600887,
+  "symbols": {
+    "ZECUSDT": {
+      "cycle_state": "WATCH_PUMP",
+      "lane": "PUMP",
+      "ready": false,
+      "timing": 36.0,
+      "confidence": 65.0,
+      "dump_score": 65,
+      "price": 1017.0,
+      "first_watch_ms": 1798740600887,
+      "watch_reset_ms": 1798740600887,
+      "watch_high_price": 1017.0,
+      "multi_day_hold": true,
+      "last_seen_ms": 1798740600887,
+      "last_ready_alert_ms": 0
+    },
+    "SOXSUSDT": {
+      "cycle_state": "WATCH_PUMP",
+      "lane": "PUMP",
+      "ready": false,
+      "timing": 42.0,
+      "confidence": 36.0,
+      "dump_score": 30,
+      "price": 42.376,
+      "first_watch_ms": 1798740600887,
+      "watch_reset_ms": 1798740600887,
+      "watch_high_price": 42.376,
+      "multi_day_hold": false,
+      "last_seen_ms": 1798740600887,
+      "last_ready_alert_ms": 0
+    },
+    "KOMAUSDT": {
+      "cycle_state": "WATCH_PUMP",
+      "lane": "PUMP",
+      "ready": false,
+      "timing": 50.0,
+      "confidence": 41.0,
+      "dump_score": 30,
+      "price": 0.013931,
+      "first_watch_ms": 1798740600887,
+      "watch_reset_ms": 1798740600887,
+      "watch_high_price": 0.013931,
+      "multi_day_hold": true,
+      "last_seen_ms": 1798740600887,
+      "last_ready_alert_ms": 0
+    },
+    "PUMPUSDT": {
+      "cycle_state": "WATCH_RETEST",
+      "lane": "RETEST",
+      "ready": false,
+      "timing": 66.0,
+      "confidence": 61.0,
+      "dump_score": 65,
+      "price": 0.003622,
+      "first_watch_ms": 1798740600887,
+      "watch_reset_ms": 1798740600887,
+      "watch_high_price": 0.003622,
+      "multi_day_hold": false,
+      "last_seen_ms": 1798740600887,
+      "last_ready_alert_ms": 0
+    },
+    "JELLYJELLYUSDT": {
+      "cycle_state": "WATCH_PUMP",
+      "lane": "PUMP",
+      "ready": false,
+      "timing": 50.0,
+      "confidence": 57.0,
+      "dump_score": 65,
+      "price": 0.03177,
+      "first_watch_ms": 1798740600887,
+      "watch_reset_ms": 1798740600887,
+      "watch_high_price": 0.03177,
+      "multi_day_hold": true,
+      "last_seen_ms": 1798740600887,
+      "last_ready_alert_ms": 0
+    },
+    "KMNOUSDT": {
+      "cycle_state": "WATCH_RETEST",
+      "lane": "RETEST",
+      "ready": false,
+      "timing": 66.0,
+      "confidence": 69.0,
+      "dump_score": 65,
+      "price": 0.01991,
+      "first_watch_ms": 1798740600887,
+      "watch_reset_ms": 1798740600887,
+      "watch_high_price": 0.01991,
+      "multi_day_hold": false,
+      "last_seen_ms": 1798740600887,
+      "last_ready_alert_ms": 0
+    }
+  }
 }
