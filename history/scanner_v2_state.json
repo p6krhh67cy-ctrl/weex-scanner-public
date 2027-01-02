@@ -1,50 +1,17 @@
 {
-  "updated_at_ms": 1798885818359,
+  "updated_at_ms": 1798887619263,
   "scanner_overlay_version": "11.8-persistent-predrop-new-high-rearm",
   "symbols": {
-    "STRKUSDT": {
-      "cycle_state": "CORRECTION_SPENT",
-      "lane": "NONE",
-      "timing": 78.0,
-      "confidence": 81.0,
-      "dump_score": 0,
-      "price": 0.07427,
-      "last_seen_ms": 1798885818359,
-      "cycle_high": 0.08544641883789382,
-      "cycle_id": 1
-    },
-    "ONUSDT": {
-      "cycle_state": "CORRECTION_SPENT",
-      "lane": "NONE",
-      "timing": 62.0,
-      "confidence": 70.0,
-      "dump_score": 0,
-      "price": 0.07815,
-      "last_seen_ms": 1798885818359,
-      "cycle_high": 0.08775602580061106,
-      "cycle_id": 2
-    },
-    "INUSDT": {
-      "cycle_state": "CORRECTION_SPENT",
-      "lane": "NONE",
-      "timing": 88.0,
-      "confidence": 70.0,
-      "dump_score": 0,
-      "price": 0.01462,
-      "last_seen_ms": 1798885818359,
-      "cycle_high": 0.017779399246017267,
-      "cycle_id": 1
-    },
-    "AIOUSDT": {
-      "cycle_state": "CORRECTION_SPENT",
-      "lane": "NONE",
+    "PUMPUSDT": {
+      "cycle_state": "WATCH_PUMP",
+      "lane": "PUMP",
       "timing": 72.0,
-      "confidence": 70.0,
-      "dump_score": 0,
-      "price": 0.02722,
-      "last_seen_ms": 1798885818359,
-      "cycle_high": 0.032159735349716445,
-      "cycle_id": 1
+      "confidence": 62.0,
+      "dump_score": 65,
+      "price": 0.003557,
+      "last_seen_ms": 1798887619263,
+      "cycle_high": 0.003968171416684002,
+      "cycle_id": 9
     },
     "OPGUSDT": {
       "cycle_state": "CORRECTION_SPENT",
@@ -52,21 +19,43 @@
       "timing": 62.0,
       "confidence": 76.0,
       "dump_score": 0,
-      "price": 0.1372,
-      "last_seen_ms": 1798885818359,
+      "price": 0.1376,
+      "last_seen_ms": 1798887619263,
       "cycle_high": 0.163003003003003,
       "cycle_id": 1
     },
-    "PUMPUSDT": {
+    "ONUSDT": {
+      "cycle_state": "WATCH_RETEST",
+      "lane": "RETEST",
+      "timing": 62.0,
+      "confidence": 66.0,
+      "dump_score": 65,
+      "price": 0.07946,
+      "last_seen_ms": 1798887619263,
+      "cycle_high": 0.08775602580061106,
+      "cycle_id": 2
+    },
+    "AGTUSDT": {
+      "cycle_state": "CORRECTION_SPENT",
+      "lane": "NONE",
+      "timing": 50.0,
+      "confidence": 54.0,
+      "dump_score": 0,
+      "price": 0.03913,
+      "last_seen_ms": 1798887619263,
+      "cycle_high": 0.04512743628185907,
+      "cycle_id": 1
+    },
+    "PRLUSDT": {
       "cycle_state": "WATCH_PUMP",
       "lane": "PUMP",
-      "timing": 52.0,
-      "confidence": 52.0,
-      "dump_score": 65,
-      "price": 0.003579,
-      "last_seen_ms": 1798885818359,
-      "cycle_high": 0.003968171416684002,
-      "cycle_id": 9
+      "timing": 76.0,
+      "confidence": 65.0,
+      "dump_score": 30,
+      "price": 0.07354,
+      "last_seen_ms": 1798887619263,
+      "cycle_high": 0.08953,
+      "cycle_id": 1
     },
     "PIEVERSEUSDT": {
       "cycle_state": "CORRECTION_SPENT",
@@ -74,109 +63,76 @@
       "timing": 50.0,
       "confidence": 60.0,
       "dump_score": 0,
-      "price": 4.3346,
-      "last_seen_ms": 1798885818359,
-      "cycle_high": 5.136999288931026,
+      "price": 4.3631,
+      "last_seen_ms": 1798887619263,
+      "cycle_high": 5.137894488930759,
       "cycle_id": 1
     },
-    "JELLYJELLYUSDT": {
-      "cycle_state": "WATCH_RETEST",
-      "lane": "RETEST",
-      "timing": 76.0,
-      "confidence": 66.0,
-      "dump_score": 65,
-      "price": 0.03704,
-      "last_seen_ms": 1798885818359,
-      "cycle_high": 0.04055178454127436,
-      "cycle_id": 1
-    },
-    "IDOLUSDT": {
+    "STRKUSDT": {
       "cycle_state": "CORRECTION_SPENT",
       "lane": "NONE",
-      "timing": 60.0,
-      "confidence": 56.0,
-      "dump_score": 0,
-      "price": 0.027023,
-      "last_seen_ms": 1798885818359,
-      "cycle_high": 0.03297455253865822,
-      "cycle_id": 1
-    },
-    "INITUSDT": {
-      "cycle_state": "WATCH_PUMP",
-      "lane": "PUMP",
-      "timing": 60.0,
-      "confidence": 40.0,
-      "dump_score": 30,
-      "price": 0.19404,
-      "last_seen_ms": 1798885818359,
-      "cycle_high": 0.21666,
-      "cycle_id": 1
-    },
-    "PRLUSDT": {
-      "cycle_state": "WATCH_PUMP",
-      "lane": "PUMP",
-      "timing": 70.0,
-      "confidence": 50.0,
-      "dump_score": 30,
-      "price": 0.08017,
-      "last_seen_ms": 1798885818359,
-      "cycle_high": 0.08953,
-      "cycle_id": 1
-    },
-    "ZECUSDT": {
-      "cycle_state": "CORRECTION_SPENT",
-      "lane": "NONE",
-      "timing": 20.0,
+      "timing": 46.0,
       "confidence": 61.0,
       "dump_score": 0,
-      "price": 911.24,
-      "last_seen_ms": 1798885818359,
-      "cycle_high": 1077.497930708289,
+      "price": 0.07328,
+      "last_seen_ms": 1798887619263,
+      "cycle_high": 0.08544641883789382,
+      "cycle_id": 1
+    },
+    "KMNOUSDT": {
+      "cycle_state": "CORRECTION_SPENT",
+      "lane": "NONE",
+      "timing": 36.0,
+      "confidence": 86.0,
+      "dump_score": 0,
+      "price": 0.01776,
+      "last_seen_ms": 1798887619263,
+      "cycle_high": 0.02154126213592233,
       "cycle_id": 1
     },
     "VVVUSDT": {
       "cycle_state": "CORRECTION_SPENT",
       "lane": "NONE",
       "timing": 36.0,
-      "confidence": 70.0,
+      "confidence": 63.0,
       "dump_score": 0,
-      "price": 35.077,
-      "last_seen_ms": 1798885818359,
+      "price": 34.874,
+      "last_seen_ms": 1798887619263,
       "cycle_high": 39.911,
       "cycle_id": 1
     },
-    "KMNOUSDT": {
-      "cycle_state": "CORRECTION_SPENT",
-      "lane": "NONE",
-      "timing": 46.0,
-      "confidence": 85.0,
-      "dump_score": 0,
-      "price": 0.01775,
-      "last_seen_ms": 1798885818359,
-      "cycle_high": 0.02154126213592233,
-      "cycle_id": 1
-    },
-    "STARUSDT": {
+    "BANUSDT": {
       "cycle_state": "WATCH_PUMP",
       "lane": "PUMP",
-      "timing": 20.0,
-      "confidence": 30.0,
-      "dump_score": 65,
-      "price": 0.0555,
-      "last_seen_ms": 1798885818359,
-      "cycle_high": 0.06344307270233196,
+      "timing": 36.0,
+      "confidence": 33.0,
+      "dump_score": 30,
+      "price": 0.12534,
+      "last_seen_ms": 1798887619263,
+      "cycle_high": 0.22265,
       "cycle_id": 1
     },
     "AVNTUSDT": {
-      "cycle_state": "TRACK",
+      "cycle_state": "CORRECTION_SPENT",
       "lane": "NONE",
       "timing": 46.0,
       "confidence": 30.0,
       "dump_score": 0,
-      "price": 0.05348,
-      "last_seen_ms": 1798885818359,
+      "price": 0.05121,
+      "last_seen_ms": 1798887619263,
       "cycle_high": 0.059521424596549806,
       "cycle_id": 1
+    },
+    "STARUSDT": {
+      "cycle_state": "TRACK",
+      "lane": "NONE",
+      "timing": 20.0,
+      "confidence": 14.0,
+      "dump_score": 0,
+      "price": 0.06228,
+      "last_seen_ms": 1798887619263,
+      "cycle_high": 0.06802,
+      "cycle_id": 2
     }
   }
 }
